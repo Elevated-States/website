@@ -31,7 +31,7 @@
     psyPlaylist: "https://www.youtube.com/playlist?list=PLF_vuqm41lQWjty6CfqTXXNu4kFk02a1i",
     mindUnderMatter: "https://www.shanemauss.com/mind-under-matter",
     hwaSpotify: "https://open.spotify.com/show/6ds0A38r6I6TNHl11EVdco",
-    hwaApple: "https://podcasts.apple.com/us/podcast/here-we-are/id944770208",
+    hwaApple: "https://podcasts.apple.com/us/podcast/here-we-are/id1614737432",
     hwaYouTube: "https://www.youtube.com/@ShaneMauss314",
     tour: "https://www.shanemauss.com/tour"
   };
@@ -42,7 +42,9 @@
     { d: "2026-10-15", city: "New York, NY", what: "Horizons: Perspectives on Psychedelics", note: "Oct 15–17", url: "https://horizonsconference.org/" },
     { d: "2026-10-23", city: "Bentonville, AR", what: "Trip Tales · Big Diamond Comedy Festival", note: "8 PM · ages 14+", url: "https://www.eventbrite.com/e/shane-mauss-presents-trip-tales-tickets-1992979640755" },
     { d: "2026-10-26", city: "Eureka Springs, AR", what: "Zombie Apocalypse Medicine Meeting", note: "Oct 26–28", url: "https://www.zombiemed.org/" },
-    { d: "2026-11-05", city: "Oklahoma City, OK", what: "Round Earther Show", note: "7 PM · tickets soon", url: "" }
+    { d: "2026-11-05", city: "Oklahoma City, OK", what: "Round Earther Show", note: "7 PM · tickets soon", url: "" },
+    { d: "2026-12-13", city: "Anchorage, AK", what: "Cosmic Relief", note: "The Aurora Room · 7 PM", url: "https://www.shanemauss.com/cosmic-relief-anchorage" },
+    { d: "2027-04-17", city: "Asheville, NC", what: "The Tripping Ball", note: "Bicycle Day weekend", url: "https://elevatedstatesproject.com/tripping-ball-asheville" }
   ];
   var CONTACT = "shanecomedyfan@gmail.com";            /* public contact on fan-facing pages */
   var INSTAGRAM = "https://www.instagram.com/shane_mauss";
@@ -167,16 +169,12 @@
     },
 
     hwa: function () {
-      /* relaunch: Thursday, October 8, 2026. Wording switches by itself on and after the day. */
-      var today = new Date(); today.setHours(0, 0, 0, 0);
-      var days = Math.round((new Date(2026, 9, 8) - today) / 86400000);
-      var badge = days > 1 ? "Relaunching Thursday, Oct 8" : days === 1 ? "Relaunching tomorrow" : days === 0 ? "Relaunched today" : "New episodes";
-      var line = days > 0 ? "The show relaunches Thursday, October 8, with new episodes. Follow it now and they come straight to you."
-        : days === 0 ? "The show relaunched today with new episodes. Follow it and they come straight to you."
-        : "New episodes are out now.";
+      /* Here We Are 2.0 relaunched Wed Nov 25, 2026; new episodes every Wednesday. */
+      var badge = "New episodes every Wednesday";
+      var line = "Here We Are 2.0 is here, with new episodes every Wednesday. Follow it and they come straight to you.";
       return section("hwa", "",
         '<div class="banner"><img src="/hub/img/hwa.jpg" width="1200" height="600" alt="Here We Are podcast" loading="lazy" decoding="async"><span class="ribbon">' + badge + "</span></div>",
-        '<div class="eyebrow">Science podcast · 300+ episodes</div>' +
+        '<div class="eyebrow">Science podcast · 400+ episodes</div>' +
         "<h2>Here We Are</h2>" +
         '<p class="lede">I talk with scientists about the meanings of life. <b>' + line + "</b></p>" +
         '<div class="btns">' + ext(LINKS.hwaSpotify, "Follow on Spotify", "primary") + ext(LINKS.hwaApple, "Apple Podcasts") + ext(LINKS.hwaYouTube, "YouTube") + "</div>");

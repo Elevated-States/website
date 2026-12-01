@@ -182,9 +182,9 @@ body.embed nav,body.embed footer{display:none}
 
 <script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
 <script src="https://cdn.jsdelivr.net/npm/topojson-client@3"></script>
-<script src="atlas-data.js?v=20261103-2"></script>
+<script src="atlas-data.js?v=20261130"></script>
 <script src="atlas-scores.js?v=20261103-2"></script>
-<script src="atlas-orgs.js?v=20261123"></script>
+<script src="atlas-orgs.js?v=20261130"></script>
 <script src="atlas-ketamine.js"></script>
 <script src="atlas-harm.js"></script>
 <script src="atlas-steps.js?v=20261103-2"></script>
@@ -442,7 +442,7 @@ function pill(t,c){var col=d3.color(c),lum=0.2126*col.r+0.7152*col.g+0.0722*col.
 /* ---- Layer explainers: what each view shows, why it matters, how it's scored ---- */
 const LAYER_INFO={
  status:{what:"Each state colored by its furthest reform: purple where psilocybin is legal for therapy or decriminalized, green where cannabis is legal or medical, amber and red where the law is most restrictive. Gold dots are cities that have decriminalized natural psychedelics.",
-   why:"It's the quickest read on where the country stands today, and on how far apart the most open and most restrictive states are."},
+   why:"It's the quickest read on where every state ranks today, and on how far apart the most open and most restrictive states are."},
  overall:{what:"One 0–100 openness score for each state. It's the number behind each state's overall rank.",
    why:"A single number makes it easy to compare states and to track progress from year to year.",
    how:["Cannabis: 30","Psilocybin: 25","Harm reduction: 15 (test strips, Good Samaritan, syringe services)","Ibogaine and MDMA access: 10","Psychedelic research: 10","Reform momentum: 10"]},

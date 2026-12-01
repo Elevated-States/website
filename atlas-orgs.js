@@ -86,7 +86,8 @@ var ORGS = {
  {n:"The Shulgin Foundation",cat:"education",city:"Lafayette",u:"https://shulginfoundation.org/",note:"Nonprofit stewarding the Shulgin Farm, Lab and archive; events and program recordings"},
  {n:"Ventura & SB Psychedelic Collective",cat:"community",city:"Ventura",u:"https://www.meetup.com/ventura-psychedelic-collective/",note:"Monthly peer psychedelic integration circle with a strict no-substances agreement"},
  {n:"Women's Visionary Council",cat:"education",city:"Bay Area",u:"https://visionarycongress.org/",note:"Oral histories, talks, grants and safety guides from women in the psychedelic field"},
- {n:"Deva Collective",cat:"research",city:"San Francisco",u:"https://www.devacollective.org/",note:"Women's-health psychedelic research nonprofit; IRB-approved perimenopause study"}
+ {n:"Deva Collective",cat:"research",city:"San Francisco",u:"https://www.devacollective.org/",note:"Women's-health psychedelic research nonprofit; IRB-approved perimenopause study"},
+ {n:"UC Davis Institute for Psychedelics and Neurotherapeutics",cat:"research",city:"Davis",u:"https://neurotherapeutics.ucdavis.edu/",note:"UC Davis institute researching how psychedelics work and non-hallucinogenic analogs"}
 ],
 "Colorado":[
  {n:"Harm Reduction Action Center",cat:"harm",city:"Denver",u:"https://harmreductionactioncenter.org/",note:"Denver syringe access and naloxone since 2002"},
@@ -132,7 +133,8 @@ var ORGS = {
  {n:"IDEA Orlando Syringe Services Program (Hope & Help)",cat:"harm",city:"Winter Park",u:"https://hopeandhelp.org/solution/syringe-service-program/",note:"Anonymous Orange County syringe exchange with HIV and Hep C testing and syringe pickup"},
  {n:"NORML of Florida",cat:"reform",city:"Statewide",u:"https://normlfl.org/",note:"Florida's state NORML affiliate, working for adult-use cannabis legalization"},
  {n:"Rebel Recovery Florida",cat:"harm",city:"West Palm Beach",u:"https://pbc.rebelrco.org/",note:"Palm Beach recovery community group running a mobile syringe exchange and Narcan access"},
- {n:"Suncoast NORML",cat:"reform",city:"Tampa",u:"https://www.suncoastnorml.org/",note:"Tampa Bay-area NORML chapter doing cannabis-reform advocacy, events and outreach"}
+ {n:"Suncoast NORML",cat:"reform",city:"Tampa",u:"https://www.suncoastnorml.org/",note:"Tampa Bay-area NORML chapter doing cannabis-reform advocacy, events and outreach"},
+ {n:"UCF Harm Reduction Research Initiative",cat:"research",city:"Orlando",u:"https://med.ucf.edu/harm-reduction/",note:"UCF College of Medicine team studying drug use, harm reduction programs and policy"}
 ],
 "Georgia":[
  {n:"Georgia Harm Reduction Coalition",cat:"harm",city:"Atlanta",u:"https://georgiaharmreduction.org/",note:"Metro Atlanta harm reduction centers, MAT, PrEP; mails free Narcan statewide"},
@@ -207,7 +209,8 @@ var ORGS = {
  {n:"UK Center on Drug and Alcohol Research (CDAR)",cat:"research",city:"Lexington",u:"https://cdar.uky.edu",note:"University substance-use and treatment research"},
  {n:"Kentucky Injury Prevention & Research Center",cat:"research",city:"Lexington",u:"https://kiprc.uky.edu/injury-focus-areas/drug-overdose-prevention",note:"Overdose prevention research and surveillance"},
  {n:"People Advocating Recovery (PAR)",cat:"community",city:"Louisville",u:"https://peopleadvocatingrecovery.org",note:"Peer recovery advocacy and policy work"},
- {n:"Voices of Hope",cat:"harm",city:"Lexington",u:"https://voicesofhopelex.org/",note:"Recovery community center with naloxone training and kits and a mobile outreach van"}
+ {n:"Voices of Hope",cat:"harm",city:"Lexington",u:"https://voicesofhopelex.org/",note:"Recovery community center with naloxone training and kits and a mobile outreach van"},
+ {n:"Northern Kentucky Health Department — Harm Reduction Services",cat:"harm",city:"Covington",u:"https://nkyhealth.org/harmreduction/",note:"Syringe exchange, mailed naloxone and test strips, and naloxone training in 3 counties"}
 ],
 "Louisiana":[
  {n:"Trystereo",cat:"harm",city:"New Orleans",u:"https://trystereo.org/",note:"Harm-reduction supplies, naloxone, wound care, trainings"},
@@ -414,7 +417,8 @@ var ORGS = {
  {n:"OSU Center for Psychedelic Drug Research & Education",cat:"research",city:"Columbus",u:"https://www.cpdre.org/",note:"Psychedelic trials, public-health research, certificate"},
  {n:"Cincinnati Psychedelic Society",cat:"community",city:"Cincinnati",u:"https://www.meetup.com/cincinnati-psychedelic-society/",note:"Education and peer support meetups"},
  {n:"Entheogenic Society of Greater Dayton",cat:"community",city:"Dayton",u:"https://www.meetup.com/entheogenic-society-of-greater-dayton/",note:"Monthly discussion, integration, safety education"},
- {n:"Caracole",cat:"harm",city:"Cincinnati",u:"https://caracole.org/",note:"HIV services; harm-reduction vending machine and weekly syringe exchange site"}
+ {n:"Caracole",cat:"harm",city:"Cincinnati",u:"https://caracole.org/",note:"HIV services; harm-reduction vending machine and weekly syringe exchange site"},
+ {n:"Thrive for Change",cat:"harm",city:"Cleveland",u:"https://thrive4change.org/",note:"Peer-run harm reduction: naloxone, test strips and syringes by mail and in person"}
 ],
 "Oklahoma":[
  {n:"Oklahoma Harm Reduction Alliance",cat:"harm",city:"Tulsa",u:"https://www.okhra.net/",note:"Naloxone by mail, disease screening, sharps-disposal kiosks"},
@@ -424,7 +428,8 @@ var ORGS = {
  {n:"Southwest Prevention Center (OU)",cat:"education",city:"Norman",u:"https://outreach.ou.edu/community-services/health-human-services/southwest-prevention-center/",note:"Substance-use prevention training and resources"},
  {n:"Wichita Mountains Prevention Network",cat:"education",city:"Lawton",u:"https://www.wmpn.org/",note:"Regional substance-misuse prevention coalitions"},
  {n:"OK I'M READY (ODMHSAS)",cat:"harm",city:"Statewide",u:"https://okimready.org/",note:"State program: free naloxone by mail, treatment and recovery finder"},
- {n:"Oklahoma Psychedelic Collective",cat:"community",city:"Statewide",u:"https://okopc.org/",note:"Psychedelic education, socials and legislative advocacy; ran Open Plains 2026 in Tulsa"}
+ {n:"Oklahoma Psychedelic Collective",cat:"community",city:"Statewide",u:"https://okopc.org/",note:"Psychedelic education, socials and legislative advocacy; ran Open Plains 2026 in Tulsa"},
+ {n:"SHRED the Stigma",cat:"harm",city:"Oklahoma City",u:"https://shredthestigmaok.org",note:"Free naloxone, fentanyl test strips and wound care delivered across the OKC metro"}
 ],
 "Oregon":[
  {n:"Max's Mission",cat:"harm",city:"Medford",u:"https://www.maxsmission.org/",note:"Naloxone distribution, syringe exchange, S. Oregon"},
@@ -514,7 +519,8 @@ var ORGS = {
  {n:"University of Utah Psychedelic Science Initiative",cat:"research",city:"Salt Lake City",u:"https://medicine.utah.edu/psychiatry/research/labs/upsi",note:"Psychedelic-assisted therapy research lab"},
  {n:"Utah Support Advocates for Recovery Awareness",cat:"community",city:"Salt Lake City",u:"https://www.utahrecovers.org/",note:"Recovery centers, peer support, advocacy"},
  {n:"Odyssey House of Utah",cat:"community",city:"Salt Lake City",u:"https://odysseyhouse.org/",note:"Utah's largest addiction-treatment nonprofit"},
- {n:"Salt Lake Harm Reduction Project",cat:"harm",city:"Salt Lake City",u:"https://www.shrpexchange.org/",note:"Salt Lake City syringe exchange with test strips, HIV/HCV testing and home delivery"}
+ {n:"Salt Lake Harm Reduction Project",cat:"harm",city:"Salt Lake City",u:"https://www.shrpexchange.org/",note:"Salt Lake City syringe exchange with test strips, HIV/HCV testing and home delivery"},
+ {n:"SLC Psychedelic Integration",cat:"community",city:"Salt Lake City",u:"https://www.meetup.com/slc-psychedelic-integration/",note:"Free community psychedelic integration circles and talks in Salt Lake City"}
 ],
 "Vermont":[
  {n:"Psychedelic Society of Vermont",cat:"community",city:"Stowe",u:"https://vermontpsychedelic.org",note:"Clinician-led psychedelic education group; annual Soulquinox Summit"},
