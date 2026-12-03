@@ -89,7 +89,7 @@
   .program .who{font-family:'Cormorant Garamond',serif;font-size:25px;font-weight:600;line-height:1.15;}
   .program .desc{font-size:14.5px;color:var(--lav);margin-top:5px;}
 
-  /* FOUNDING — invitation card */
+  /* FOUNDING — Holiday Sale card */
   .founding{background:
       radial-gradient(80% 120% at 50% 0%, rgba(217,178,106,.12), transparent 60%),
       linear-gradient(180deg,var(--panel),var(--night));
@@ -102,6 +102,8 @@
   .tiers{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin:26px 0 8px;}
   .tier{background:rgba(14,9,32,.5);border:1px solid var(--line);border-radius:14px;padding:18px 28px;min-width:200px;}
   .tier-gold{border-color:var(--gold);background:linear-gradient(180deg,rgba(217,178,106,.14),rgba(14,9,32,.4));}
+  .tiers.four{max-width:520px;margin-left:auto;margin-right:auto;}
+  .tiers.four .tier{flex:1 1 210px;}
   .tprice{font-family:'Cormorant Garamond',serif;font-size:40px;font-weight:600;color:var(--gold-soft);line-height:1;}
   .tname{font-size:14px;font-weight:600;color:var(--cream);margin-top:5px;letter-spacing:.02em;}
   .tnote{font-size:12px;color:var(--mute);margin-top:4px;}
@@ -158,12 +160,12 @@
     <div class="tag">Sophistication meets play.</div>
     <div class="facts">
       <div class="fact"><div class="l">When</div><div class="v">Sat, April 17, 2027 <small>· Bicycle Day weekend</small></div></div>
-      <div class="fact"><div class="l">Time</div><div class="v">Doors at 4 PM <small>· Show at 5</small></div></div>
+      <div class="fact"><div class="l">Time</div><div class="v">Doors at 4 PM <small>· Opening comedy at 5</small></div></div>
       <div class="fact"><div class="l">Where</div><div class="v">Asheville, NC</div></div>
       <div class="fact"><div class="l">Venue</div><div class="v">The Crest Pavilion</div></div>
     </div>
     <div class="cta-row">
-      <a class="btn btn-primary" href="#founding">Request a Founding invitation</a>
+      <a class="btn btn-primary" href="https://thetrippingball.ticketspice.com/the-tripping-ball" target="_blank" rel="noopener">Get tickets</a>
       <a class="btn btn-ghost" href="#join">Join the guest list</a>
     </div>
   </div>
@@ -210,36 +212,22 @@
   </div>
 </section>
 
-<!-- ============ FOUNDING CIRCLE ============ -->
+<!-- ============ HOLIDAY SALE (the Founding Circle) ============ -->
 <section id="founding">
   <div class="wrap">
     <div class="founding">
-      <div class="badge">By invitation · Limited to 50</div>
+      <div class="badge">Holiday Sale · The first 50 seats</div>
       <div class="eyebrow">The Founding Circle</div>
       <h2 class="serif">Be one of the first fifty.</h2>
-      <p>Founding invitations go to our earliest guests — before any public release. The finest seats, founding recognition, and a treasured role in a night built to travel city to city.</p>
-      <div class="tiers">
-        <div class="tier"><div class="tname" style="font-size:16px">Founding Guest</div><div class="tnote">First 50 · below every future price</div></div>
-        <div class="tier tier-gold"><div class="tname" style="font-size:16px">Founding Patron</div><div class="tnote">Best seats · founding recognition</div></div>
+      <p>The first fifty seats are half price, as single seats, tables or Visionary seats. A table takes eight of the fifty.</p>
+      <div class="tiers four">
+        <div class="tier"><div class="tname" style="font-size:16px">Founding Guest</div><div class="tnote">$150 a seat · regular $300</div></div>
+        <div class="tier"><div class="tname" style="font-size:16px">Table of 8</div><div class="tnote">$1,000 · regular $2,000</div></div>
+        <div class="tier tier-gold"><div class="tname" style="font-size:16px">Visionary</div><div class="tnote">$275 a seat · regular $550</div></div>
+        <div class="tier tier-gold"><div class="tname" style="font-size:16px">Visionary Table of 8</div><div class="tnote">$2,000 · regular $4,000</div></div>
       </div>
-      <p class="reassure">Invitations aren't open yet. Put your name down and you'll hear from us first — before anything is announced publicly.</p>
-
-      <form id="waitlistForm" name="ticket-waitlist" method="POST" data-netlify="true" netlify-honeypot="bot-field"
-            class="form-row" style="justify-content:center;max-width:520px;margin:24px auto 0">
-        <input type="hidden" name="form-name" value="ticket-waitlist">
-        <input type="hidden" name="event" value="Asheville — April 17, 2027">
-        <p style="display:none"><label>Skip: <input name="bot-field"></label></p>
-        <input type="email" name="email" placeholder="you@email.com" required aria-label="Your email">
-        <select name="interest" aria-label="What you're interested in" style="padding:12px 14px;border-radius:999px;border:1px solid var(--line);background:rgba(14,9,32,.6);color:var(--cream);font-family:inherit;font-size:14px">
-          <option value="Founding Guest">A founding seat</option>
-          <option value="Founding Patron">A patron seat / table</option>
-          <option value="Just keep me posted">Just keep me posted</option>
-        </select>
-        <button class="btn btn-primary" type="submit">Put me on the list</button>
-      </form>
-      <div id="waitlistOk" style="display:none;margin-top:18px;color:var(--gold-soft);font-size:15px">
-        You're on the list. We'll write to you before invitations open — nothing else.
-      </div>
+      <p class="reassure">Every seat comes with dinner and the whole night. Visionary seats are at the tables nearest the stage, with a meet and greet with Shane Mauss and Leonard Pickard before the night begins. Prices are per seat, plus 7% North Carolina sales tax. No booking fees.</p>
+      <div class="cta-row" style="margin-top:26px"><a class="btn btn-primary" href="https://thetrippingball.ticketspice.com/the-tripping-ball" target="_blank" rel="noopener">Get tickets</a></div>
     </div>
   </div>
 </section>
@@ -250,7 +238,7 @@
     <div class="split">
       <div class="panelc">
         <h3 class="serif">Join the guest list</h3>
-        <p>Leave your email and you'll be first to know as the lineup and invitations are announced.</p>
+        <p>Leave your email and you'll hear as the rest of the lineup is announced.</p>
         <form id="guestForm" name="ticket-waitlist" method="POST" data-netlify="true" netlify-honeypot="bot-field" class="form-row">
           <input type="hidden" name="form-name" value="ticket-waitlist">
           <input type="hidden" name="event" value="Asheville — April 17, 2027">
