@@ -163,9 +163,9 @@
         '<p class="lede">Sophistication meets play at The Tripping Ball—an evening of comedy, science, dinner, dancing, and delightfully extravagant attire. Featuring <b>The Default Mode Orchestra</b>, leading researchers, and a conversation with legendary LSD chemist Leonard Pickard, all hosted by comedian Shane Mauss. Dress up, open your mind, and join us for a different kind of ball.</p>' +
         '<div class="feature"><div class="k">Headline conversation</div><div class="t">Leonard Pickard</div>' +
         "<p>The chemist said to have made 90% of the world's LSD. He served 20 years of two life sentences before his release in 2020.</p></div>" +
-        '<div class="founding"><span class="badge">Founding Circle</span><div class="t">Be one of the first fifty.</div>' +
-        "<p>The Founding Circle gets in below every future price and hears the rest of the lineup first. Tickets aren't on sale yet.</p>" +
-        ownA("/tripping-ball-asheville.html#founding", "Join the guest list →", "primary") + "</div>");
+        '<div class="founding"><span class="badge">Holiday Sale</span><div class="t">Be one of the first fifty.</div>' +
+        "<p>Tickets are on sale. The first fifty seats are half price, as single seats, tables or Visionary seats.</p>" +
+        ext("https://thetrippingball.ticketspice.com/the-tripping-ball", "Get tickets →", "primary") + ownA("/tripping-ball-asheville.html", "About the night") + "</div>");
     },
 
     hwa: function () {
